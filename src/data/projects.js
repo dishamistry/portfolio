@@ -11,6 +11,23 @@
  */
 export const projects = [
   {
+    title: 'Modular Multi-Tenant API',
+    description: 'A modular, multi-tenant sales API built with Laravel 13, featuring a separate database for each tenant.',
+    technologies: [
+      'Laravel 13',
+      'PHP 8.5',
+      'Multi-Tenancy',
+      'SaaS',
+      'REST API',
+      'Modular Monolith',
+      'API Versioning',
+      'PHPStan',
+    ],
+    repoUrl: 'https://github.com/dishamistry/modular-multi-tenant-api',
+    type: 'personal',
+    featured: true,
+  },
+  {
     title: 'Telco Plans and Applications',
     description: 'A Laravel 11 application with PHPUnit tests.',
     technologies: ['Laravel 11', 'PHP', 'PHPUnit'],
